@@ -1,0 +1,40 @@
+# 编译生成的文件
+build/
+devel/
+install/
+*.o
+*.so
+*.a
+
+# ROS 相关
+*.bag
+rosbags/
+.log
+*.rosinstall
+
+# 点云/地图文件（大文件不要上传）
+*.pcd
+*.ply
+*.las
+*.bin
+maps/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*~
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
