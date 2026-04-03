@@ -38,5 +38,3 @@ logs/
 # 临时文件
 *.tmp
 *.temp
-src/ORB_SLAM3/
-src/ORB_SLAM3_ROS2/

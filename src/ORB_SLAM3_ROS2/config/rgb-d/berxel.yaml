@@ -1,0 +1,56 @@
+%YAML:1.0
+
+#--------------------------------------------------------------------------------------------
+# Camera Calibration Parameters
+#--------------------------------------------------------------------------------------------
+Camera.type: "PinHole"
+
+# 相机内参
+Camera.fx: 390.8844909667969
+Camera.fy: 390.53387451171875
+Camera.cx: 324.8867492675781
+Camera.cy: 199.2250213623047
+
+# 畸变参数
+Camera.k1: 0.0
+Camera.k2: 0.0
+Camera.p1: 0.0
+Camera.p2: 0.0
+
+# 图像分辨率
+Camera.width: 640
+Camera.height: 400
+
+# 帧率与颜色顺序
+Camera.fps: 30.0
+Camera.RGB: 1
+
+# RGB-D 必须的 "伪双目" 参数 (基线 baseline * fx。假设 Berxel 基线约 5cm，50mm * 390 / 1000 ≈ 20.0)
+Camera.bf: 20.0
+
+# 深度图参数 (注意：绝对不能加 RGBD. 前缀)
+ThDepth: 40.0
+DepthMapFactor: 1000.0
+
+#--------------------------------------------------------------------------------------------
+# ORB Parameters
+#--------------------------------------------------------------------------------------------
+ORBextractor.nFeatures: 1000
+ORBextractor.scaleFactor: 1.2
+ORBextractor.nLevels: 8
+ORBextractor.iniThFAST: 20
+ORBextractor.minThFAST: 7
+
+#--------------------------------------------------------------------------------------------
+# Viewer Parameters
+#--------------------------------------------------------------------------------------------
+Viewer.KeyFrameSize: 0.05
+Viewer.KeyFrameLineWidth: 1.0
+Viewer.GraphLineWidth: 0.9
+Viewer.PointSize: 2.0
+Viewer.CameraSize: 0.08
+Viewer.CameraLineWidth: 3.0
+Viewer.ViewpointX: 0.0
+Viewer.ViewpointY: -0.7
+Viewer.ViewpointZ: -1.8
+Viewer.ViewpointF: 500.0
